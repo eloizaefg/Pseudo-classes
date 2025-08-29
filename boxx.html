@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>CSS Zen Garden: The Beauty of CSS Design</title>
+    <link rel="stylesheet" href="style.css?v=8may2013" media="screen">
+    <link rel="alternate" type="application/rss+xml" title="RSS" href="http://www.csszengarden.com/zengarden.xml">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Dave Shea">
+    <meta name="description" content="A demonstration of what can be accomplished visually through CSS-based design.">
+    <meta name="robots" content="all">
+
+    <style>
+        /* 1. Personalização dos links */
+        a {
+            color: #1f295c; /* cor de destaque */
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        a:hover,
+        a:focus {
+            color: #3e4f9e; /* cor mais clara/escura ao passar o mouse */
+        }
+
+        a:visited {
+            font-weight: normal; /* visitados não ficam em negrito */
+        }
+
+        /* 2. Destaque da primeira letra do primeiro parágrafo da seção principal */
+        .main p:first-of-type::first-letter {
+            font-size: 3em; /* 3x maior */
+            font-family: "Georgia", serif; /* fonte diferente da escolhida para o site */
+            float: left; /* flutua à esquerda */
+            margin-right: 5px; /* espaço entre a letra e o texto */
+            line-height: 1; /* ajusta o espaçamento vertical */
+        }
+
+        /* 3. Separadores no menu de design */
+        .design-selection ul li {
+            border-top: 1px solid #ccc; /* borda superior em todos */
+            padding: 5px 0; /* espaço interno */
+        }
+
+        .design-selection ul li:last-child {
+            border-bottom: 1px solid #ccc; /* borda inferior apenas no último item */
+        }
+    </style>
+
+    <!--[if lt IE 9]>
+    <script src="script/html5shiv.js"></script>
+    <![endif]-->
+</head>
+
+<body id="css-zen-garden">
+<div class="page-wrapper">
+
+    <!-- Seção de Introdução -->
+    <section class="intro" id="zen-intro">
+        <header role="banner">
+            <h1>CSS Zen Garden</h1>
+            <h2>The Beauty of <abbr title="Cascading Style Sheets">CSS</abbr> Design</h2>
+        </header>
+
+        <div class="summary" id="zen-summary" role="article">
+            <p>A demonstration of what can be accomplished through <abbr title="Cascading Style Sheets">CSS</abbr>-based design. Select any style sheet from the list to load it into this page.</p>
+            <p>Download the example <a href="/examples/index">HTML file</a> and <a href="/examples/style.css">CSS file</a></p>
+        </div>
+
+        <div class="preamble" id="zen-preamble" role="article">
+            <h3>The Road to Enlightenment</h3>
+            <p>Littering a dark and dreary road lay the past relics of browser-specific tags, incompatible <abbr title="Document Object Model">DOM</abbr>s, broken <abbr title="Cascading Style Sheets">CSS</abbr> support, and abandoned browsers.</p>
+            <p>We must clear the mind of the past. Web enlightenment has been achieved thanks to the tireless efforts of folk like the <abbr title="World Wide Web Consortium">W3C</abbr>, <abbr title="Web Standards Project">WaSP</abbr>, and the major browser creators.</p>
+            <p>The CSS Zen Garden invites you to relax and meditate on the important lessons of the masters. Begin to see with clarity. Learn to use the time-honored techniques in new and invigorating fashion. Become one with the web.</p>
+        </div>
+    </section>
+
+    <!-- Conteúdo Principal -->
+    <div class="main supporting" id="zen-supporting" role="main">
+        <div class="explanation" id="zen-explanation" role="article">
+            <h3>So What is This About?</h3>
+            <p>There is a continuing need to show the power of CSS. The Zen Garden aims to excite, inspire, and encourage participation.</p>
+        </div>
+
+        <div class="participation" id="zen-participation" role="article">
+            <h3>Participation</h3>
+            <p>Strong visual design has always been our focus. You are modifying this page, so strong CSS skills are necessary too.</p>
+        </div>
+
+        <div class="benefits" id="zen-benefits" role="article">
+            <h3>Benefits</h3>
+            <p>Why participate? For recognition, inspiration, and a resource we can all refer to showing people how amazing CSS really can be.</p>
+        </div>
+
+        <div class="requirements" id="zen-requirements" role="article">
+            <h3>Requirements</h3>
+            <p>Where possible, we would like to see mostly CSS 1 & 2 usage. CSS 3 & 4 should be limited to widely-supported elements only, or strong fallbacks should be provided.</p>
+        </div>
+
+        <footer>
+            <a href="http://validator.w3.org/check/referer" class="zen-validate-html">HTML</a>
+            <a href="http://jigsaw.w3.org/css-validator/check/referer" class="zen-validate-css">CSS</a>
+            <a href="http://creativecommons.org/licenses/by-nc-sa/3.0/" class="zen-license">CC</a>
+            <a href="http://mezzoblue.com/zengarden/faq/#aaa" class="zen-accessibility">A11y</a>
+            <a href="https://github.com/mezzoblue/csszengarden.com" class="zen-github">GH</a>
+        </footer>
+    </div>
+
+    <!-- Sidebar / Menu -->
+    <aside class="sidebar" role="complementary">
+        <div class="wrapper">
+            <div class="design-selection">
+                <h3>Select a Design:</h3>
+                <nav role="navigation">
+                    <ul>
+                        <li><a href="/221/">Mid Century Modern</a> by <a href="http://andrewlohman.com/">Andrew Lohman</a></li>
+                        <li><a href="/220/">Garments</a> by <a href="http://danielmall.com/">Dan Mall</a></li>
+                        <li><a href="/219/">Steel</a> by <a href="http://steffen-knoeller.de">Steffen Knoeller</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="design-archives">
+                <h3>Archives:</h3>
+                <nav role="navigation">
+                    <ul>
+                        <li class="next"><a href="/214/page1">Next Designs &rsaquo;</a></li>
+                        <li class="viewall"><a href="/pages/alldesigns/">View All Designs</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="zen-resources">
+                <h3>Resources:</h3>
+                <ul>
+                    <li><a href="style.css">View This Design's CSS</a></li>
+                    <li><a href="/pages/resources/">CSS Resources</a></li>
+                    <li><a href="/pages/faq/">FAQ</a></li>
+                    <li><a href="/pages/submit/">Submit a Design</a></li>
+                    <li><a href="/pages/translations/">Translations</a></li>
+                </ul>
+            </div>
+        </div>
+    </aside>
+
+</div>
+</body>
+</html>
